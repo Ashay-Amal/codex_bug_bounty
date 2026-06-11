@@ -3,7 +3,7 @@
 
 set -euo pipefail
 
-AGENT="${BBHUNT_AGENT:-claude}"
+AGENT="${BBHUNT_AGENT:-codex}"
 SCOPE="global"
 SETUP_BURP="ask"
 
@@ -12,7 +12,7 @@ usage() {
 Usage: ./install.sh [--agent claude|opencode|pi|codex|agents|standalone|all] [--global|--project]
 
 Defaults:
-  ./install.sh                    Install for Claude Code globally
+  ./install.sh                    Install for Codex globally
 
 Standalone (no subscription needed):
   ./install.sh --agent standalone Install 'bughunter' system command
@@ -111,7 +111,7 @@ install_claude() {
         root="$HOME/.claude"
     fi
 
-    echo "Installing Claude Bug Bounty for Claude Code ($SCOPE)..."
+    echo "Installing Codex Bug Bounty for Codex-style Agent Skills ($SCOPE)..."
     copy_tree_items "skills/*" "$root/skills" "skill"
     copy_files "commands/*.md" "$root/commands" "command"
     copy_files "agents/*.md" "$root/agents" "agent"

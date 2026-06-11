@@ -1,6 +1,6 @@
 # Bug Bounty Agent Toolkit — Plugin Guide
 
-This repo is an agent-portable bug bounty plugin for professional hunting across HackerOne, Bugcrowd, Intigriti, and Immunefi. It supports Claude Code, OpenCode, Pi Agent, Codex-style Agent Skills, and shared `.agents/skills` harnesses.
+This repo is an agent-portable bug bounty plugin for professional hunting across HackerOne, Bugcrowd, Intigriti, and Immunefi. It supports Codex-style Agent Skills first, while still working with Claude Code, OpenCode, Pi Agent, and shared `.agents/skills` harnesses.
 
 ## What's Here
 
@@ -106,11 +106,10 @@ This repo is an agent-portable bug bounty plugin for professional hunting across
 ## Start Here
 
 ```bash
-Codex
-# /recon target.com
-# /hunt target.com
-# /validate   (after finding something)
-# /report     (after validation passes)
+/recon target.com
+/hunt target.com
+/validate   # after finding something
+/report     # after validation passes
 ```
 
 ## Install Skills

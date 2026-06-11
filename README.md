@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="logo.png" alt="Claude Bug Bounty" width="280"/>
+  <img src="logo.png" alt="Codex Bug Bounty" width="280"/>
 </p>
 
-<h1 align="center">Claude Bug Bounty</h1>
+<h1 align="center">Codex Bug Bounty</h1>
 
 <p align="center">
   <b>AI-powered bug bounty hunting — recon to report, in your terminal.</b><br>
@@ -13,7 +13,7 @@
   <a href="https://github.com/shuvonsec/claude-bug-bounty/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/Python-3.8+-3776AB.svg?style=flat-square&logo=python&logoColor=white" alt="Python 3.8+">
   <img src="https://img.shields.io/badge/Tests-passing-brightgreen.svg?style=flat-square" alt="Tests">
-  <a href="https://claude.ai/claude-code"><img src="https://img.shields.io/badge/Claude_Code-Plugin-D97706.svg?style=flat-square" alt="Claude Code"></a>
+  <a href="https://openai.com/codex"><img src="https://img.shields.io/badge/Codex-Ready-10B981.svg?style=flat-square" alt="Codex"></a>
   <a href="#contributing"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"></a>
 </p>
 
@@ -25,23 +25,23 @@
 
 ## What Is This?
 
-A [Claude Code](https://claude.ai/claude-code) plugin that turns your AI assistant into a professional bug bounty hunting partner. Give it a target — it handles recon, tests for vulnerabilities, validates findings through a strict gate, and writes submission-ready reports for HackerOne, Bugcrowd, Intigriti, and Immunefi.
+A Codex-first bug bounty toolkit that turns your AI assistant into a professional hunting partner. Give it a target — it handles recon, tests for vulnerabilities, validates findings through a strict gate, and writes submission-ready reports for HackerOne, Bugcrowd, Intigriti, and Immunefi.
 
 **It remembers everything.** Patterns found on one target inform the next. Sessions pick up where they left off.
 
-> Requires [Claude Code](https://claude.ai/claude-code) with a Claude Pro / Max plan or an Anthropic API key.
+> Requires a Codex-capable agent environment for the slash-command workflow, or Claude Code/OpenCode/Pi Agent if you prefer those harnesses.
 
 ---
 
 ## Quick Start
 
-**Option A — let Claude install it** *(recommended)*
+**Option A — let Codex install it** *(recommended)*
 
-Open your terminal, run `claude`, then paste:
+Open your terminal in Codex, then paste:
 
 ```text
-Install the Claude Bug Bounty toolkit from https://github.com/shuvonsec/claude-bug-bounty
-into ~/tools/. Clone the repo, run ./install_tools.sh then ./install.sh.
+Install the Codex Bug Bounty toolkit from https://github.com/shuvonsec/claude-bug-bounty
+into ~/tools/. Clone the repo, run ./install_tools.sh then ./install.sh --agent codex --project.
 Verify /recon /hunt /validate /report are available. If anything breaks, tell me
 which tool failed and the exact one-line fix.
 ```
@@ -52,13 +52,13 @@ which tool failed and the exact one-line fix.
 git clone https://github.com/shuvonsec/claude-bug-bounty.git
 cd claude-bug-bounty
 chmod +x install_tools.sh && ./install_tools.sh   # subfinder · httpx · nuclei · katana · ffuf · dalfox
-chmod +x install.sh      && ./install.sh          # skills + commands → ~/.claude/
+chmod +x install.sh      && ./install.sh --agent codex --project   # skills + commands → .codex/
 ```
 
 **Then start hunting:**
 
 ```bash
-claude
+codex
 /recon target.com        # map the attack surface
 /hunt target.com         # test for vulnerabilities
 /validate                # run the 7-Question Gate
